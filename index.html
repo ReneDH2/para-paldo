@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Paldo 💛</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --verde-fondo: #93a35b;
+            --verde-claro: #c4d191;
+            --amarillo-gatito: #f7df65;
+            --naranja-suave: #e69d45;
+            --marron-linea: #8f2d14;
+            --crema: #fffdf2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--verde-fondo);
+            /* Fondo con destellos suaves similares al dibujo */
+            background-image: 
+                radial-gradient(rgba(255, 253, 242, 0.35) 2px, transparent 2px),
+                radial-gradient(rgba(255, 253, 242, 0.25) 1.5px, transparent 1.5px);
+            background-size: 90px 90px;
+            background-position: 0 0, 45px 45px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--marron-linea);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Destellos decorativos de fondo */
+        .sparkle {
+            position: fixed;
+            color: rgba(255, 253, 242, 0.8);
+            font-size: 22px;
+            pointer-events: none;
+            z-index: 0;
+            animation: twinkle 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes twinkle {
+            from { opacity: 0.3; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Lluvia de café, croissant y corazón amarillo */
+        .falling-item {
+            position: fixed;
+            top: -50px;
+            user-select: none;
+            pointer-events: none;
+            z-index: 1;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-60px) rotate(0deg);
+                opacity: 1;
+            }
+            85% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Tarjeta principal de la carta */
+        .card {
+            background-color: var(--crema);
+            border: 4px solid var(--marron-linea);
+            border-radius: 28px;
+            box-shadow: 0 10px 0 rgba(143, 45, 20, 0.25);
+            max-width: 560px;
+            width: 100%;
+            padding: 32px 26px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--verde-claro);
+            color: var(--marron-linea);
+            border: 2.5px solid var(--marron-linea);
+            padding: 5px 16px;
+            border-radius: 50px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-family: 'Fredoka', sans-serif;
+            color: var(--marron-linea);
+            font-size: 2rem;
+            margin-bottom: 18px;
+            text-shadow: 2px 2px 0 var(--amarillo-gatito);
+        }
+
+        .mensaje {
+            font-size: 1.15rem;
+            line-height: 1.65;
+            font-weight: 700;
+            background-color: rgba(247, 223, 101, 0.28);
+            border: 2.5px dashed var(--naranja-suave);
+            border-radius: 18px;
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        /* Contenedor del GIF */
+        .gif-box {
+            background-color: var(--verde-claro);
+            border: 3.5px solid var(--marron-linea);
+            border-radius: 20px;
+            padding: 12px;
+            margin-bottom: 20px;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        .gif-box img {
+            max-width: 100%;
+            width: 300px;
+            border-radius: 12px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Botones */
+        .btn-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .btn {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1rem;
+            color: var(--marron-linea);
+            background-color: var(--amarillo-gatito);
+            border: 3px solid var(--marron-linea);
+            border-radius: 50px;
+            padding: 11px 22px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 4px 0 var(--marron-linea);
+            transition: transform 0.1s, box-shadow 0.1s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 var(--marron-linea);
+        }
+
+        .btn-music {
+            background-color: var(--verde-claro);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Destellos tipo el dibujo -->
+    <div class="sparkle" style="top: 12%; left: 10%;">✦</div>
+    <div class="sparkle" style="top: 22%; right: 12%; animation-delay: 1s;">✧</div>
+    <div class="sparkle" style="bottom: 18%; left: 14%; animation-delay: 0.5s;">✧</div>
+    <div class="sparkle" style="bottom: 15%; right: 10%; animation-delay: 1.5s;">✦</div>
+
+    <!-- Música de fondo -->
+    <audio id="bgMusic" loop>
+        <source src="Utilidad/Cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card">
+        <div class="badge">✧ Con mucho amor ✧</div>
+        <h1>Para Paldo 💛</h1>
+
+       <p class="mensaje">
+            Te amo tanto desde el primer día que te conocí, tu risa, tu voz y tu ternura llena todo de mí, te amo Paldo y siempre te amaré, eres el que me dio esperanza en mi peor momento en donde decidi cambiar por ti y dejar de ser un pendejo<br><br>
+            <strong>Atte: Raz...</strong>
+        </p>
+
+        <!-- GIF -->
+        <div class="gif-box">
+            <img src="Utilidad/PaldoAC_11.gif" alt="GIF especial para Paldo">
+        </div>
+
+        <div class="btn-container">
+            <!-- Botón para descargar el GIF -->
+            <a href="Utilidad/PaldoAC_11.gif" download="PaldoAC_11.gif" class="btn">
+                ⬇️ Descargar GIF
+            </a>
+
+            <!-- Botón para reproducir/pausar la música -->
+            <button id="musicBtn" class="btn btn-music" onclick="toggleMusic()">
+                🎵 Poner música
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // --- Lluvia de café, croissant y corazón amarillo ---
+        const items = ['☕', '🥐', '💛'];
+
+        function createFallingItem() {
+            const el = document.createElement('div');
+            el.classList.add('falling-item');
+            el.textContent = items[Math.floor(Math.random() * items.length)];
+            
+            el.style.left = Math.random() * 100 + 'vw';
+            el.style.fontSize = (Math.random() * 18 + 22) + 'px';
+            el.style.animationDuration = (Math.random() * 4 + 4) + 's';
+            
+            document.body.appendChild(el);
+
+            setTimeout(() => {
+                el.remove();
+            }, 8500);
+        }
+
+        // Genera un elemento cada 350ms
+        setInterval(createFallingItem, 350);
+
+        // --- Control de música de fondo ---
+        const music = document.getElementById('bgMusic');
+        const musicBtn = document.getElementById('musicBtn');
+        let isPlaying = false;
+
+        function toggleMusic() {
+            if (isPlaying) {
+                music.pause();
+                musicBtn.textContent = '🎵 Poner música';
+                isPlaying = false;
+            } else {
+                music.play().then(() => {
+                    musicBtn.textContent = '⏸️ Pausar música';
+                    isPlaying = true;
+                }).catch(() => {
+                    musicBtn.textContent = '🎵 Toca otra vez';
+                });
+            }
+        }
+
+        // Intenta reproducir al primer clic en la pantalla
+        document.body.addEventListener('click', function startOnce(e) {
+            if (e.target.id !== 'musicBtn' && !isPlaying) {
+                music.play().then(() => {
+                    musicBtn.textContent = '⏸️ Pausar música';
+                    isPlaying = true;
+                }).catch(() => {});
+            }
+        }, { once: true });
+    </script>
+
+</body>
+</html>
